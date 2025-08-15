@@ -1,0 +1,14 @@
+[
+{
+  "modid": "${modId}",
+  "name": "${modName}",
+  "description": "A Mod to renew your Session",
+  "version": "${modVersion}",
+  "mcversion": "[1.7.10]",
+  "url": "https://github.com/JackOfNoneTrades/ReAuthDevEd",
+  "authorList": ["TechnicianLP"],
+  "logoFile": "assets/${modId}/logo.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]
